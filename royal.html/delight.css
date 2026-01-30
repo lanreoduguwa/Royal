@@ -1,0 +1,439 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: "Poppins", sans-serif;
+
+}
+
+html{
+    font-size: 62.5%;
+}
+
+.slideshow{
+      width: 100vw;
+      height: 90vh;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      animation: image-slide 20s ease-in-out infinite;
+      justify-content: center;
+      align-content: center;
+
+}
+@keyframes image-slide{
+    0% {background-image: url(chuttersnap-s5kdGfTxVc4-unsplash.jpg);}
+    25% {background-image: url(life-s-captured-sparks-omBEgDTkzLw-unsplash.jpg);}
+    50% {background-image: url(mar-bustos-ARVFsI-32Uk-unsplash.jpg);}
+    75% {background-image: url(csm_julius-berger-expertise-infrastructure-aa-bridge-00_37dcf85a60.jpg);}
+    100% {background-image: url(juho-luomala-K2AWz4lXrAM-unsplash.jpg);}
+}
+
+/*header*/
+header {
+    background: #00f; color: #ffff;
+    padding: 3rem;
+   /* margin-bottom: 2rem;*/
+    flex-direction: column;
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-height: 1100px;
+        margin: auto;
+    }
+    nav ul{
+        display: flex;
+        gap: 0.1rem;
+        
+    }
+    nav a:hover{
+        text-decoration: none;
+        
+    }
+    
+    ul {
+        list-style: none;
+    }
+    .logo-top{
+        width: 30px;
+        
+    }
+    .logo {
+        font-size: 1.5rem;
+        font-weight: 400;
+        letter-spacing: -1px;
+        line-height: 1.2;  
+    }
+    .btn{
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-decoration: none;
+    padding: rem 10rem;  
+    border-radius: 5px;
+}
+.btn-primary:link, .btn-primary:visited{
+   color: #ffffff;
+    background-color: #00f;
+    border: 2px solid #00f;
+}
+
+.btn-primary:hover, .btn-primary:active{
+    color:#ffffff;
+    background-color: #87CEEB;
+    border: 2px solid #87CEEB;
+}
+
+    .btn-primary-outline:link, .btn-primary-outline:visited{
+     color: #ffffff;
+    background-color: #00f;
+    border: 2px solid #00f;
+}
+
+.btn-primary-outline:hover, .btn-primary-outline:active{
+    color:#87CEEB;
+    background-color: #ffffff;;
+    border: 2px solid #87CEEB;
+}
+}
+
+
+h1{
+    font-size: 6rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    color: #212529;   
+    font-weight: 700;
+}
+
+span{
+    display: inline-block;
+   color:  #5d5de1;
+}
+.words{
+    font-size: 2rem;
+    text-align: center;
+    color: #495057;
+    line-height: 1.5;
+}
+/*container*/
+.container{
+    max-width: 1100px;
+    margin:auto;
+    padding: 2rem 1rem;
+}
+
+/*feature-title*/
+.feature-title{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #00f;
+}
+
+ul {
+    list-style: none;
+}
+
+/*destination-grid*/
+.destinations-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px, 1fr));
+    gap:1rem;
+}
+
+.destinations-card{
+    background: #00f;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+.destinations-card img {
+    width:100%;
+    height:180px;
+    object-fit: cover;
+}
+
+.destinations-card h3{
+    margin: 5rem;
+    color: #ffffff;
+    font-size:2rem ;
+    
+}
+.destinations-card p{
+    padding: 0 5rem 5rem;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 400;
+    color: #ffff;
+
+}
+
+.service-list{
+    background: #00f;
+    gap:1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+    border-radius: 4px;
+
+}
+.services{
+     display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px, 1fr));
+    gap:1rem;
+}
+
+.service-list img {
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+.service-list h3{
+    margin: 5rem;
+    color: #ffffff;
+    font-size:2rem ;
+}
+.service-list p{
+   padding: 0 5rem 5rem;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 400;
+    color: #ffff;
+}
+a{
+    padding: 0 rem 5rem;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #ffff;
+}
+
+.feature-title{
+    background: #00f;
+    font-size:3rem ;
+    text-align: center;
+    text-overflow:hidden;
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+    color: #ffffff;
+    box-sizing: 8px;
+}
+
+p{
+   font-weight: 400;
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    font-size: 2rem;
+    color: #212529;
+}
+
+.Tour h2{
+    color: #ffffff;
+    background: #00f;
+    font-size: 1.8rem;
+    margin-top: 3rem;
+    text-align: center;
+    .Tour p{
+    font-weight: 400;
+    text-align: left;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    font-size: 2rem;
+    color: #212529;
+    margin-top: 2rem;
+
+}
+ }
+
+ .Places-carousel {
+    position: relative;
+    max-width: 600px;
+    height: 300px;
+    overflow: hidden;
+    margin: auto;
+
+    .carousel-slide {
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    display: flex;
+ } 
+ }
+
+ /* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+
+ /*style the form element with a border around it*/
+ form{
+    border: 4px solid #00f;
+ }
+
+ /* adding of padding and background color to newsletter-container*/
+ .Newsletter-container{
+    padding: 20px;
+    background-image: url(pexels-djamel-ramdani-84328305-32494860.jpg);
+    background-repeat: repeat-y;
+    background-size: cover;
+ }
+
+ /*style the input element and d submit button*/
+  input[ type=text], input[type=submit] {
+    width: 100%;
+    padding: 20px;
+    display: inline-block;
+    border: 1px solid #00f;
+    box-sizing: border-box;
+  }
+
+  /*add margins to the checkbox*/
+   input[type=submit]{
+    margin-top: 15px;
+   }
+
+   /*color the subscribe button*/
+   input[type=submit] {
+    background-color: #00f;
+    color: #ffffff;
+   }
+
+   input[type=submit]:hover {
+    opacity:0.8;
+   }
+
+   /*style the h2 of the form elemet*/
+   .Newsletter-container h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+   }
+
+   /*add background image to the footer container*/
+   .footer-container {
+    background-image: url(cristina-glebova-FbNoihuPJNs-unsplash.jpg);
+    background-repeat: repeat-y;
+    background-size: cover;
+   }
+
+   /*add margin to the footer*/
+   .footer-container {
+    margin-bottom: 2px;
+    flex-direction: column;
+    margin-top: 8rem;
+    gap: 2rem;
+   /* text-align: center;*/
+   align-items: center;
+   display: flex;
+ text-decoration:none;
+   }
+
+   .logo-bottom {
+    width: 50px;
+    margin-top: 1.5rem;
+   }
+
+   .social-icons-container {
+    width:20px;
+    display: flex;
+    gap:1.5rem;
+    align-items: center;
+    justify-content: center;
+   }
+   .call-actions {
+    width: 20px ;
+   }
+
+   .footer-link-container{
+               text-align: center;
+               display: flex;
+               gap:1.5rem;
+               justify-content: center;
+   }

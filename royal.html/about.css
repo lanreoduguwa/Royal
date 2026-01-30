@@ -1,0 +1,241 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    font-family:"Poppins", sans-serif;
+    
+    
+
+}
+
+.nav {
+    background-color: #0BDA51;
+    padding: 0rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    padding: 0;
+    margin:0;
+    display: flex;
+    flex-wrap: wrap;
+    font-weight: bold;
+}
+
+ul li{
+    list-style: none;
+}
+
+ul li a{
+    text-decoration: none;
+    color: gold;
+    font-size: 15px;
+    display: block;
+    padding: 10px 20px;
+    position: relative;
+}
+ul li a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100px;
+    height: 2px;
+    background-color:gold;
+    transform: scale(0);
+    transition: all 0.5s;
+    transform-origin: left;
+}
+
+ul li a::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left:0;
+    width: 100px;
+    height: 2px;
+    background-color:gold;
+    transform: scale(0);
+    transition: all 0.5s;
+    transform-origin: right;
+}
+ul li a:hover::before, ul li a:hover::after {
+    transform: scale(1);
+}
+
+.nav{
+    background-image: url(tosin.jpeg);
+}
+.logo a{
+    color: gold;
+    text-decoration: none;
+}
+.logo{
+    font-size: 15px;
+    color: gold;
+    font-weight: bold;
+}
+.address{
+    font-size: 15px;
+    color: gold;
+    font-weight: bold;
+}
+.address img{
+    width: 20px;
+    height: 20px;
+}
+.call-to-bar{
+    font-size: 15px;
+    color:gold;
+    font-weight: bold;
+}
+
+.call-to-bar img{
+    width: 20px;
+    height: 20px;
+}
+
+h2{
+    font-size: 24px;
+    font-weight: bold;
+    color: gold;
+    text-align: center;
+    margin-top: 1rem;
+}
+.about-us{
+    margin-top: 1rem;
+    background-image:url(off.jpeg);
+    background-size: auto;
+    background-position: center;
+    background-repeat: repeat-x;
+    max-width: 100%;
+    height: 200px;
+}
+.content{
+    font-size: 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    line-height: 2.5;
+}
+
+.content img{
+    width: 100px;
+    align-items: center;
+    justify-items: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.container{
+    padding:50px 20px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.box h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.box p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+@media ( max-width:768px){
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width:480px) {
+    .box h2{
+        font-size:24px;
+    }
+    .box p{
+        font-size: 16px;
+    }
+    .container{
+        padding: 30px 10px;
+    }
+    .ul li a{
+        font-size: 15px;
+    }
+    .h2{
+        font-size: 24px;
+    }
+
+
+}
+@media(max-width:789){
+    .nav{
+        align-items: center;
+        display: flex;
+    }
+    .ul{
+        display: flex;
+    }
+    .ul li a{
+        display: block;
+    }
+
+}
+.Contact-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 10px;
+    background-image: url(tosin.jpeg);
+    margin-top: 2rem;
+}
+
+.card{
+    color: gold;
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    width: 30%px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+
+}
+.card img{
+    width: 40px;
+    margin-bottom: 10px;
+}
+.card h3{
+    margin-bottom: 10px;
+}
+.card p{
+    margin-bottom: 5px;
+}
+.card .visit-us{
+    background-color: green;
+}
+.footer{
+    background-color: black;
+    padding: 15px;
+     
+}
+.footer p{
+   color: gold;
+   text-align: center;
+   font-size: 12px;
+}
+.footer h2{
+    font-size: 20px;
+}
+.footer-link-container{
+ text-align: center;
+ display: flex;
+ gap:1.5rem;
+justify-content: center;
+}

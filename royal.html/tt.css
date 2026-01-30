@@ -1,0 +1,148 @@
+root {
+    --primary   : #004080;
+    --accent    : #ff6600;
+    --text      : #333;
+    --light-bg  : #f5f5f5;
+    --white     : #fff;
+    --font-main : Arial, Helvetica, sans-serif;
+    --font-head : "Trebuchet MS", Arial, sans-serif;
+}
+
+/* Basic reset */
+* { box-sizing: border-box; margin:0; padding:0; }
+
+html, body {
+    font-family: var(--font-main);
+    color: var(--text);
+    line-height: 1.6;
+    background-color: var(--light-bg);
+    animation: bgChange 15s infinite;
+    background-size: cover;
+    background-position: center;
+    transition: background 1s ease;
+}
+
+/* Background animation */
+@keyframes bgChange {
+    0%   { background-image: url('https:                                                                                            
+    33%  { background-image: url('https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1920&q=80'); }
+    66%  { background-image: url('https:                                                                                            
+    100% { background-image: url('https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1920&q=80'); }
+}
+
+/* Header & contact bar */
+header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 1.5rem;
+    text-align: center;
+}
+header h1 { margin:0; font-family:var(--font-head); font-size:2rem; }
+
+.contact-bar {
+    background: var(--light-bg);
+    padding:0.8rem;
+    text-align:center;
+    font-size:0.95rem;
+}
+.contact-bar p { margin:0.rem 0; }
+
+/* Main layout */
+.main { max-width:1000px; margin:2rem auto; padding:0 1rem; }
+.section { margin-bottom:3rem; background:rgba(255,255,255,0.9); padding:11.5rem; border-radius:8px; }
+
+/* Headings */
+h2 {
+    color: var(--primary);
+    font-family: var(--font-head);
+    font-size:1.8rem;
+    margin-bottom:0.8rem;
+    border-bottom:2px solid var(--accent);
+    display:inline-block;
+    padding-bottom:00.2rem;
+}
+
+/* Lists */
+ul, ol { margin-left:1.5rem; margin-bottom:1rem; }
+li { margin-bottom:0.5rem; }
+
+/* Links & buttons */
+a { color: var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; }
+.btn {
+    display:inline-block; background:var(--accent); color:var(--white);
+    padding:00.5rem 1rem; border-radius:4px; font-weight:bold;
+    transition:background 0.2s;
+}
+.btn:hover { background:#e65c00; text-decoration:none; }
+
+/* Newsletter form */
+.newsletter-form input[type="email"] {
+    padding:0.5rem; width:250px; max-width:90%;
+    border:1px solid #ccc; border-radius:4px; margin-right:0.5rem;
+}
+.newsletter-form button {
+    padding:0.5rem 1rem; background:var(--accent); color:var(--white);
+    border:none; border-radius:4px; cursor:pointer; font-weight:bold;
+}
+.newsletter-form button:hover { background:#e65c00; }
+
+/* Footer */
+footer {
+    background: var(--primary); color: var(--white);
+    text-align:center; padding:1rem; margin-top:3rem;
+}
+/* slideshow*/
+.slideshow-container{
+     max-width:1000px;
+     position: relative;
+     margin: auto;
+}
+/*hide image by default*/
+.myslides {
+    display:none;
+}
+/*Next & previous buttons*/
+.prev, .next {
+    cursor: pointer;
+    position:absolute;
+    top:50%;
+    width:auto;
+    margin-top: -22px;
+    padding:16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+
+}
+/*position the next button to the right*/
+.next {
+    right:0;
+    border-radius: 3px 0 0 3px;
+}
+/* on hover, add a black background color with a little bit see through*/
+.prev:hover, .next:hover{
+    background-color: rgba(0, 0, 0, 8);
+}
+/* caption text*/
+.text {
+    color:#fff;
+    font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100;
+    text-align: center;
+}
+
+
+/* Responsive tweaks */
+@media (max-width:768px){
+    header h1 { font-size:1.6rem; }
+    h2 { font-size:1.5rem; }
+    .newsletter-form input[type="email"] { width:100%; margin-bottom:0.5rem; }
+    .newsletter-form button { width:100%; }
+}
